@@ -26,7 +26,7 @@ SELL_RATIO_MAX = 0.55      # cumulative sell SOL / buy SOL
 SEATS = 4                  # max concurrent positions we will open
 
 # --- sizing / pyramid ---
-PROBE_SOL = 0.40
+PROBE_SOL = 0.20
 ADD_SOL = 0.35
 ADD_STEP = 0.12            # add when price is this far above last add
 MAX_ADDS = 12
